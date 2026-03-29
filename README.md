@@ -44,18 +44,6 @@ Berbeda dari implementasi biasa yang menggunakan tipe `int` bawaan Python, proje
 python main.py
 ```
 
-Atau langsung di script:
-
-```python
-a = BigInteger("999999999999999999")
-b = BigInteger("1")
-
-a += b
-print(a)
-```
-
----
-
 ## ⚠️ Catatan
 
 Beberapa operasi sengaja tidak diimplementasikan:
